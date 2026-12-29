@@ -1,0 +1,35 @@
+MOONSTONE MANOR - ROOM MAP
+
+                         [Old Library] ---- [Workshop]
+                               |                 |
+                               |                 |
+[Overgrown Garden] --- [Entrance Hall] --- [Kitchen]
+        |                                      |
+        |                                      |
+ [Observatory] <---- [Underground Tunnel]   [Dark Cellar]
+        ^                    |                  |
+        |                    +------------------+
+        |                                       |
+        +-------------------- [Observatory]     |
+                                                |
+                                         [Vault Entrance]
+                                                |
+                                         [Moonstone Chamber]
+
+ITEM LOCATIONS
+- Entrance Hall: map
+- Old Library: brass key
+- Kitchen: lantern
+- Overgrown Garden: silver coin
+- Workshop: iron gear
+
+LOCKS AND PUZZLES
+- Dark Cellar -> Vault Entrance: use brass key in the Dark Cellar.
+- Observatory: use iron gear to open the hidden mechanism.
+- Secret ending: keep the silver coin, open the hidden route in the Observatory,
+  and use the silver coin there.
+
+THREE ENDINGS
+1. Treasure Found: unlock the vault and enter the Moonstone Chamber.
+2. Secret Guardian: activate the Observatory secret while carrying the silver coin.
+3. Adventure Abandoned: type quit at any time.
